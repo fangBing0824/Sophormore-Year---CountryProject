@@ -1,0 +1,35 @@
+#dress{
+  background-color:#FFC0C7;
+  border-radius:15px;
+}
+
+#dress img{  
+ box-shadow:2px 2px 5px rgba(0,0,0,0.8);
+}
+
+#dress img:hover{
+  box-shadow:3px 3px 7px rgba(0,0,0,1.5);
+}
+
+#food img{
+  border-style:inset;
+}
+
+#food img:hover{
+  border-style:outset;
+  box-shadow: 10px 10px 5px lightblue;
+}
+
+.flow img{
+  width:80px; 
+  width: 50%; 
+  opacity: 1; 
+  margin: 10px;
+  border-radius: 25px;
+}
+
+.overflow{
+  overflow-x: auto;
+  height: 400px;
+  background-color:lightblue;
+}

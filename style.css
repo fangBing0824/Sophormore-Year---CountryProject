@@ -1,0 +1,143 @@
+*{
+  font-family:cursive;
+  transition:0.5s;
+}
+
+nav a{
+  color:black;
+  margin:0 10px 0 10px;
+  display:inline-block;
+  width:20%;
+  text-align:center;
+}
+
+nav a:hover{
+  color:white;
+  background-color:black;
+}
+#banner h1:hover{color:yellow;
+}
+
+h1:hover{
+  font-size:300%;
+  color:red;
+  overflow:hidden;
+}
+
+h2:hover{
+  font-family:monospace;
+  color:red;
+  overflow:hidden;
+}
+
+#banner{
+  height: 400px;
+  width: 100%;
+  text-align:center;
+  background-image:url("https://www.state.gov/wp-content/uploads/2023/07/shutterstock_245773270v2.jpg");
+  padding: 300px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color:white;
+  padding:50px;
+  margin:0px;
+}
+
+#title{
+  margin: 0px;
+  font-size: 150px;
+}
+
+.container{
+  display:flex;
+  felx:1;
+}
+
+div.container {
+  width:100%;
+  overflow:auto;
+}
+div.container div {
+  width:33%;  
+  float:left;
+  border-style:dashed;
+}
+
+div.container img{
+  border: 1px solid white;
+  border-radius: 10px;
+  padding: 20px;
+  width: 200px;
+}
+
+div a:hover{
+  color:red;
+}
+
+div.container img:hover{
+  box-shadow: 0 0 10px 10px rgba(0, 140, 186, 0.5);
+}
+
+.flex-container {
+  display: flex;
+  flex-direction: row;
+  align-items:center;
+  justify-content:center;
+}
+div .gallery{
+  border: 7px solid black;
+}
+div .gallery:hover{
+  border: 7px solid orange;
+}
+
+.flex-container2 {
+  display: flex;
+  flex-direction: row;
+  align-items:center;
+  justify-content:center;
+}
+
+.gallery2 img{
+  filter:blur(20%);
+  object-fit:cover;
+  overflow:hidden;
+  box-shadow:2px 2px 5px rgba(0,0,0,0.8);
+  margin:50px;
+}
+.gallery2 img:hover{
+  filter:blur(0%);
+  box-shadow:3px 3px 7px rgba(0,0,0,0.9);
+  height:235px;
+  width:235px;
+  margin:50px 65px;
+  overflow:hidden;
+}
+
+.flex-container3 {
+  display: flex;
+  flex-direction: row;
+  align-items:center;
+  justify-content:center;
+}
+
+.gallery3 img{
+  filter:grayscale(100%);
+  overflow:hidden;
+  box-shadow:2px 2px 5px rgba(0,0,0,0.8);
+  margin:50px;
+}
+
+.gallery3 img:hover{
+  filter:grayscale(0%);
+  box-shadow:3px 3px 7px rgba(0,0,0,0.9);
+  margin:50px 65px;
+}
+
+#footer {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
